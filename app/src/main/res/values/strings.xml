@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="hint_first_number">Enter first number</string>
+    <string name="hint_second_number">Enter second number</string>
+    <string name="button_plus_text">+</string>
+    <string name="button_minus_text">−</string>
+    <string name="button_multiply_text">×</string>
+    <string name="button_divide_text">÷</string>
+    <string name="result_default">Result</string>
+    <string name="error_empty_input">Please enter both numbers</string>
+    <string name="error_invalid_format">Invalid number format</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+</resources>
